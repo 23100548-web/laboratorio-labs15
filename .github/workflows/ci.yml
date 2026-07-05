@@ -115,6 +115,7 @@ jobs:
           component: false
           record: false
           publish-summary: true
+          browser: chrome
 
       - name: Subir Todos los Screenshots
         uses: actions/upload-artifact@v4
