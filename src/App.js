@@ -220,4 +220,5 @@ return (
 
 
 
+// Triggering new deployment after deactivating Vercel protection
 export default App;
